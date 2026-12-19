@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#140d20" />
+  <meta name="description" content="Pearlend4 - streamer su TikTok e community Discord." />
+  <title>Pearlend4 | Streamer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Creepster&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="assets/pearlend4.css" />
+  <script src="assets/pearlend4.js" defer></script>
+</head>
+<body>
+  <div class="background-media" aria-hidden="true">
+    <video id="pearl-video" loop playsinline muted preload="none"></video>
+    <div class="background-tint"></div>
+  </div>
+
+  <div class="entry-screen" id="entry-screen" role="button" tabindex="0" aria-label="Click to enter">
+    <div class="entry-content">
+      <span class="entry-kicker"><span class="live-dot"></span> PEARLEND4</span>
+      <h2>click to enter...</h2>
+    </div>
+  </div>
+
+  <div class="site-shell">
+    <aside class="profile-panel">
+      <div class="portrait-frame">
+        <img class="portrait" src="assets/pearlend4-avatar.png" alt="Foto profilo di Pearlend4" />
+        <span class="portrait-orbit" aria-hidden="true"></span>
+      </div>
+      <p class="profile-kicker">TIKTOK STREAMER</p>
+      <h1 class="profile-name">Pearlend4</h1>
+      <p class="profile-bio">Live, giochi e momenti da condividere. Ci vediamo nella chat.</p>
+
+      <div class="profile-links">
+        <a class="profile-link tiktok-link" href="https://www.tiktok.com/@pearlend4?lang=encpu" target="_blank" rel="noopener noreferrer">
+          <span class="profile-link-icon"><i class="fa-brands fa-tiktok" aria-hidden="true"></i></span>
+          <span class="profile-link-copy"><strong>TikTok</strong><small>@pearlend4</small></span>
+          <i class="fa-solid fa-arrow-up-right-from-square profile-link-arrow" aria-hidden="true"></i>
+        </a>
+        <a class="profile-link discord-link" href="https://discord.gg/dEq6zZSWF" target="_blank" rel="noopener noreferrer">
+          <span class="profile-link-icon"><i class="fa-brands fa-discord" aria-hidden="true"></i></span>
+          <span class="profile-link-copy"><strong>Discord</strong><small>Server Pearl End</small></span>
+          <i class="fa-solid fa-arrow-up-right-from-square profile-link-arrow" aria-hidden="true"></i>
+        </a>
+      </div>
+
+      <nav class="profile-nav" aria-label="Navigazione">
+        <a href="#home"><span>01</span> Home</a>
+        <a href="#setup"><span>02</span> Il mio setup</a>
+        <a href="#community"><span>03</span> Community</a>
+      </nav>
+
+      <div class="audio-control" id="audio-control">
+        <button class="audio-toggle" id="audio-toggle" type="button" aria-label="Disattiva audio">
+          <i class="fa-solid fa-volume-high" aria-hidden="true"></i>
+        </button>
+        <label class="visually-hidden" for="volume-slider">Volume video</label>
+        <input id="volume-slider" type="range" min="0" max="100" value="80" />
+      </div>
+      <button class="cookie-button" id="cookie-button" type="button" aria-haspopup="dialog" aria-controls="privacy-dialog">
+        <i class="fa-solid fa-cookie-bite" aria-hidden="true"></i>
+        <span>Cookie e privacy</span>
+        <i class="fa-solid fa-arrow-up-right-from-square cookie-arrow" aria-hidden="true"></i>
+      </button>
+    </aside>
+
+    <main class="page-content">
+      <section class="hero-section" id="home">
+        <div class="hero-meta">
+          <span class="live-status"><span class="live-dot"></span> STREAMMA SU TIKTOK</span>
+          <span class="hero-index">PEARL END / 2026</span>
+        </div>
+        <p class="hero-overline">BENVENUTI NEL MIO SPAZIO</p>
+        <h2 class="hero-title">Ci vediamo<br /><span>in live.</span></h2>
+        <p class="hero-copy">Seguimi su TikTok per le dirette e passa dal server Discord per stare in community anche fuori dalla live.</p>
+        <div class="hero-actions">
+          <a class="primary-action" href="https://www.tiktok.com/@pearlend4?lang=encpu" target="_blank" rel="noopener noreferrer">
+            <i class="fa-brands fa-tiktok" aria-hidden="true"></i>
+            Vai su TikTok
+          </a>
+          <a class="text-action" href="#setup">Scopri il setup <i class="fa-solid fa-arrow-down" aria-hidden="true"></i></a>
+        </div>
+        <span class="hero-mark" aria-hidden="true">P.</span>
+      </section>
+
+      <section class="content-section setup-section" id="setup">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">01 / HARDWARE</p>
+            <h2>La postazione</h2>
+          </div>
+          <i class="fa-solid fa-laptop section-heading-icon" aria-hidden="true"></i>
+        </div>
+        <p class="section-intro">Il setup da cui partono le live.</p>
+        <div class="spec-list">
+          <article class="spec-row">
+            <span class="spec-icon"><i class="fa-solid fa-microchip" aria-hidden="true"></i></span>
+            <span class="spec-label">Processore</span>
+            <strong>AMD Ryzen 7 6800H</strong>
+          </article>
+          <article class="spec-row">
+            <span class="spec-icon"><i class="fa-solid fa-display" aria-hidden="true"></i></span>
+            <span class="spec-label">Scheda video</span>
+            <strong>NVIDIA GeForce RTX 3050</strong>
+          </article>
+          <article class="spec-row">
+            <span class="spec-icon"><i class="fa-solid fa-memory" aria-hidden="true"></i></span>
+            <span class="spec-label">Memoria</span>
+            <strong>16 GB RAM</strong>
+          </article>
+        </div>
+      </section>
+
+      <section class="community-section" id="community">
+        <div>
+          <p class="section-kicker">02 / FUORI DALLA LIVE</p>
+          <h2>La community continua su Discord.</h2>
+        </div>
+        <a class="discord-action" href="https://discord.gg/dEq6zZSWF" target="_blank" rel="noopener noreferrer">
+          <i class="fa-brands fa-discord" aria-hidden="true"></i>
+          Entra nel server
+          <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+        </a>
+      </section>
+
+      <footer class="site-footer">
+        <span>PEARLEND4</span>
+        <a href="#home">Torna su <i class="fa-solid fa-arrow-up" aria-hidden="true"></i></a>
+      </footer>
+    </main>
+  </div>
+
+  <dialog class="privacy-dialog" id="privacy-dialog" aria-labelledby="privacy-title" aria-describedby="privacy-description">
+    <div class="privacy-panel">
+      <button class="privacy-close" id="privacy-close" type="button" aria-label="Chiudi informativa">
+        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+      </button>
+      <p class="section-kicker">PRIVACY</p>
+      <h2 id="privacy-title">Cookie e privacy</h2>
+      <div id="privacy-description" class="privacy-copy">
+        <p>Questo sito non usa cookie di profilazione né strumenti di analisi o pubblicità. Le impostazioni del volume valgono solo durante la visita e non vengono salvate.</p>
+        <p>Google Fonts e Font Awesome sono caricati da servizi esterni, che possono ricevere i normali dati tecnici di connessione. I link a TikTok e Discord si aprono solo quando li selezioni.</p>
+      </div>
+      <button class="privacy-dismiss" id="privacy-dismiss" type="button">Ho capito</button>
+    </div>
+  </dialog>
+</body>
+</html>
